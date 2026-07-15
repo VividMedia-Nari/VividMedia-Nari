@@ -91,7 +91,7 @@ To become a cybersecurity specialist capable of:
 
 ## 📫 Contact
 
-For security-related discussions, collaborations, or development projects:
+For security-related discussions, collaborations, or development projects: vividmedia.ask@gmail.com
 
 - GitHub Issues / Discussions are welcome
 - Feel free to connect through my repositories
