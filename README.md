@@ -46,8 +46,6 @@ Languages and technologies I work with:
 ### Tools & Platforms
 - Git & GitHub
 - Linux
-- Docker
-- Cloud Platforms
 - Security Testing Tools
 
 ---
